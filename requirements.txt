@@ -1,0 +1,17 @@
+# Data engineering
+geopandas>=0.14
+shapely>=2.0
+numpy>=1.24
+pandas>=2.0
+requests>=2.31
+
+# Earth Engine (burned area + raster covariates)
+earthengine-api>=0.1.390
+# geemap  # optional, convenient for EE + geopandas interop
+
+# Regression discontinuity (Calonico-Cattaneo-Titiunik)
+rdrobust>=1.3
+matplotlib>=3.7
+
+# Optional, for proper spatial-HAC standard errors (or use R's conleyreg)
+# libpysal>=4.9

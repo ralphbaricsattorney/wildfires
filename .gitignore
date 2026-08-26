@@ -1,0 +1,51 @@
+# ── OS / editor cruft ─────────────────────────────────────────────────────
+.DS_Store
+._*
+.idea/
+.vscode/
+*.swp
+*~
+
+# ── Secrets ───────────────────────────────────────────────────────────────
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials
+credentials.json
+
+# ── Python ────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+*.egg-info/
+
+# ── R ─────────────────────────────────────────────────────────────────────
+.Rhistory
+.Rapp.history
+.RData
+.Ruserdata
+.Rproj.user/
+
+# ── Claude Code local state ───────────────────────────────────────────────
+.claude/settings.local.json
+
+# ── Government bulk downloads (re-fetch with src/03_fetch_firms.py,
+#    src/09_prescribed_fetch.py, and the URLs in README.md) ────────────────
+data/
+results/
+*.gpkg
+*.dbf
+*.shp
+*.shx
+*.sbn
+*.sbx
+*.prj
